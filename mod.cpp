@@ -1,0 +1,11 @@
+name = "BZD_UK_Equipment ";
+author = "Blizzard";
+logo = "BZD_Logo.paa";
+logoOver = "BZD_Logo.paa";
+tooltip = "UK Uniforms";
+tooltipOwned = "UK Uniforms";
+picture = "BZD_Logo.paa";
+actionName = "";
+action = "";
+overview = "Mod to support UK Units.";
+logoSmall = "BZD_Logo.paa";
