@@ -1,0 +1,26 @@
+name = "UK Equipment"
+author = "Blizzard"
+prefix = "BZD"
+mainprefix = "z"
+
+[version]
+git_hash = 0
+
+[hemtt.launch.default]
+workshop = [
+    "450814997", # CBA_A3's Workshop ID
+    "463939057", # ACE's Workshop ID
+    "1661066023", # RKSL Studios - Attachments v3.02
+    "893339590", # 3CB Equipment
+    "374775446", # Fifty Shades of Female
+    "3281467332", #Shaleshock's Invisible Uniform & Head
+]
+
+[files]
+include = [
+    "mod.cpp",
+    "BZD_Logo.paa",
+]
+exclude = [
+    "exclude",
+]
